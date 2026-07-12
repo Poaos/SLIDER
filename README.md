@@ -18,9 +18,10 @@ Learn more about the project by clicking the cover image below.
 
 We validated SLIDER on a custom-built UAV platform in unstructured environments. The system demonstrates robust performance with onboard computing.
 
-<video src=".datas/slider-building.mp4" controls muted loop playsinline width="800"></video>
+![slider-demo1](.datas/slider-building.gif)
 
-<video src=".datas/slider-park.mp4" controls muted loop playsinline width="800"></video>
+![slider-demo2](.datas/slider-park.gif)
+
 
 ## 🤓 Acknowledgments
 
